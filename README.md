@@ -1,5 +1,6 @@
 # Portafolio de Kay Rodríguez
 
+
 Sitio estático (HTML + CSS + JavaScript puros). No necesita instalación, Node, `npm`, build ni librerías de movimiento: todas las animaciones están escritas en el propio `index.html`.
 
 ## Estructura (no cambies nombres ni carpetas)
